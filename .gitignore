@@ -1,3 +1,7 @@
 .vercel
 .env*
 node_modules
+
+# Previews, screenshots and report PDFs generated while working in this chat.
+# They live beside the repo for convenience; none of them are source.
+Claude outputs/
